@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Anjali Thakur! 👋
 
-<!--
-**Anjali-source01/Anjali-source01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Developer | BSc IT Student
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 I'm passionate about software development and technology.
+
+🌱 Currently learning:
+- C#
+- .NET Framework
+- ASP.NET Web Forms & MVC
+- SQL Server
+- ADO.NET
+- HTML & CSS
+
+🛠️ Interested in:
+- Web Development
+- Software Development
+- Database Management
+
+📌 I'm currently working on improving my programming skills and building practical projects.
+
+🤝 Always ready to learn, collaborate and explore new technologies.
